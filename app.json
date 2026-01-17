@@ -2,8 +2,8 @@
   "expo": {
     "name": "Grocero",
     "slug": "grocero",
-    "scheme": "Grocero",
-    "version": "1.0.0",
+    "scheme": "grocero",
+    "version": "1.0.1",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -16,7 +16,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.abdullahalsasa.grocero",
-      "buildNumber": "8",
+      "buildNumber": "10",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSCalendarsUsageDescription": "Grocero can add grocery reminders to your calendar if you choose.",
