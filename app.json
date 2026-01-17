@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Grocero",
+    "slug": "grocero",
+    "scheme": "Grocero",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.abdullahalsasa.grocero",
+      "buildNumber": "8",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCalendarsUsageDescription": "Grocero can add grocery reminders to your calendar if you choose.",
+        "NSContactsUsageDescription": "Grocero can access contacts only if you choose to share a list with someone.",
+        "NSCameraUsageDescription": "Grocero uses the camera to scan items or add product photos if you choose.",
+        "NSLocationWhenInUseUsageDescription": "Grocero uses your location to help you attach a location to a list or reminder when you choose.",
+        "NSRemindersUsageDescription": "Grocero uses reminders to help you remember shopping items (optional)."
+      }
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "package": "com.abdullahalsasa.grocero"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "35ad8f31-9bc5-48ef-90d9-ac7e6dfb9ade"
+      }
+    }
+  }
+}
